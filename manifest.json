@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Garbage Disposal for X",
+  "version": "0.1.0",
+  "description": "Blocks overlong posts on X and incinerates them with style.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "renderer.js",
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
